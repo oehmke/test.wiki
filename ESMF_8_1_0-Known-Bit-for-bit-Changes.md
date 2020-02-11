@@ -1,13 +1,13 @@
 
-* ESMF_8_1_0_beta_snapshot_08
+# ESMF_8_1_0_beta_snapshot_08
   * Commit: d28a0ddec035ea81c8ca29576d767ebf6968e1a7
     * Reason for change: This commit fixes a problem that could result in erroneously unmapped destinations when going from a very fine source grid to a coarse destination grid (e.g. 1/20 degree to 10x15 degree).
     * Expected bit-for-bit changes:
       * ESMF_REGRIDMETHOD_CONSERVE2ND: roundoff level changes in weight values because of a change in the order of calculation.
 
-* ESMF_8_1_0_beta_snapshot_07
+## ESMF_8_1_0_beta_snapshot_07
 
-* ESMF_8_1_0_beta_snapshot_06
+### ESMF_8_1_0_beta_snapshot_06
 
 * ESMF_8_1_0_beta_snapshot_05
 
