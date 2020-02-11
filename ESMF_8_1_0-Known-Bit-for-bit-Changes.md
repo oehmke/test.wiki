@@ -1,3 +1,4 @@
+This page describes the known or expected bit-for-bit changes between ESMF_8_1_0 beta snapshots. If there is no entry between snapshots, then there are no known bit-for-bit changes between them. However, given the finite nature of testing and human understanding, it's possible that there are changes that we haven't discovered yet. As new ones are discovered we will continue to add them even between older snapshots. 
 
 ### ESMF_8_1_0_beta_snapshot_08
   * Commit: d28a0ddec035ea81c8ca29576d767ebf6968e1a7
