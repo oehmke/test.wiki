@@ -2,13 +2,20 @@ This page describes the known or expected bit-for-bit changes between ESMF_8_1_0
 
 The bit-for-bit changes covered here do not include those caused by aggressive compiler optimizations. For example, our current bit-for-bit testing is done using flags that limit compiler optimizations to those that don't change answers (e.g. "-fp-model precise" on Intel compilers). 
 
+### ESMF_8_1_0_beta_snapshot_27
+  * Commit: 4705401ae41865f13f6b997a16efa04eb46e43f7
+    * Reason for change: This commit fixes an issue where in some cases creep fill weights can trigger an assertion in the code that redistributes weights to their final decomposition. 
+    * Expected bit-for-bit changes:
+      * extrapMethod=ESMF_EXTRAPMETHOD_CREEP: Small weight changes for the extrapolated destination locations. 
+
 ### ESMF_8_1_0_beta_snapshot_26
   * Commit: 5724188759aa17b6ff5f1f955619bc4fd9b55313
     * Reason for change: This commit optimizes the creep fill so the memory doesn't increase as quickly for large numbers of creep levels. 
     * Expected bit-for-bit changes:
-      * ESMF_EXTRAPMETHOD_CREEP: Small weight changes for the extrapolated destination locations. 
+      * extrapMethod=ESMF_EXTRAPMETHOD_CREEP: Small weight changes for the extrapolated destination locations. 
 
 ### ESMF_8_1_0_beta_snapshot_25
+
 
 ### ESMF_8_1_0_beta_snapshot_21
   * Commit: 3ebfb90053a3491ff811ea151e152c86245ddb14
