@@ -2,13 +2,13 @@ This page describes the known or expected bit-for-bit changes between ESMF_8_2_0
 
 The bit-for-bit changes covered here do not include those caused by aggressive compiler optimizations. For example, our current bit-for-bit testing is done using flags that limit compiler optimizations to those that don't change answers (e.g. "-fp-model precise" on Intel compilers).
 
-ESMF_8_2_0_beta_snapshot_06
+### ESMF_8_2_0_beta_snapshot_06
 
 * Commit: 2193fa3f8adc34b07f59def167cb36f405c74bdf
-> Reason for change: This commit fixes an issue where the weight file output from the ESMF_RegridWeightGen application can have small errors when the application is run on a grid with greater than 16,777,217 locations, and one of the grids is unstructured. Here "locations" means the part of the grid that the regridding was run on (e.g. cells for conservative). 
-> Expected bit-for-bit changes:
-All regrid methods: Changes only in regrid weights output from the ESMF_RegridWeightGen application, and only when one of the grids is larger than 16,777,217 locations and one of the grids is unstructured. 
+  * Reason for change: This commit fixes an issue where the weight file output from the ESMF_RegridWeightGen application can have small errors when the application is run on a grid with greater than 16,777,217 locations, and one of the grids is unstructured. Here "locations" means the part of the grid that the regridding was run on (e.g. cells for conservative). 
+  * Expected bit-for-bit changes:
+    * All regrid methods: Changes only in regrid weights output from the ESMF_RegridWeightGen application, and only when one of the grids is larger than 16,777,217 locations and one of the grids is unstructured. 
 
-ESMF_8_2_0_beta_snapshot_05
+### ESMF_8_2_0_beta_snapshot_05
 
-ESMF_8_1_0
+### ESMF_8_1_0
