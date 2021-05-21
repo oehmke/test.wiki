@@ -2,6 +2,15 @@ This page describes the known or expected bit-for-bit changes between ESMF_8_2_0
 
 The bit-for-bit changes covered here do not include those caused by aggressive compiler optimizations. For example, our current bit-for-bit testing is done using flags that limit compiler optimizations to those that don't change answers (e.g. "-fp-model precise" on Intel compilers).
 
+### ESMF_8_2_0_beta_snapshot_10
+
+* Commit: 9654c13d108a75486561e417eff99f0d0271299a
+  * Reason for change: This commit fixes an issue where some points were not being mapped when the source grid was really high resolution (e.g. c5760). 
+  * Expected bit-for-bit changes:
+    * ESMF_REGRIDMETHOD_BILINEAR and ESMF_REGRIDMETHOD_PATCH: Some points right along the outside edge of a source grid that were previously unmapped, may now be mapped. 
+
+### ESMF_8_2_0_beta_snapshot_09
+
 ### ESMF_8_2_0_beta_snapshot_06
 
 * Commit: 2193fa3f8adc34b07f59def167cb36f405c74bdf
