@@ -11,6 +11,15 @@ The bit-for-bit changes covered here do not include those caused by aggressive c
 
 ### ESMF_8_2_0_beta_snapshot_09
 
+### ESMF_8_2_0_beta_snapshot_08
+
+* Commit: 7969da3634228e458b3d33e41084b40a038e3696
+  * Reason for change: This commit improves the speed of the 3D spherical bilinear algorithm back to where it was before ESMF 8.0.0.
+  * Expected bit-for-bit changes:
+    * ESMF_REGRIDMETHOD_BILINEAR: Possible small weight changes (likely round off level) when using 3D spherical bilinear, because now the algorithm can stop sooner. 
+
+### ESMF_8_2_0_beta_snapshot_07
+
 ### ESMF_8_2_0_beta_snapshot_06
 
 * Commit: 2193fa3f8adc34b07f59def167cb36f405c74bdf
