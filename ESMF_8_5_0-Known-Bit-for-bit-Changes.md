@@ -3,7 +3,7 @@
 * Commits: 30365a87b3a44291505bd7661dc8d1de7e8ff084, 77c8b1704dab8345375190353b1d7d667c531612
   * Reason for change: These commits fix an error in first-order conservative weight calculation that will occur in some situations when a destination cell is a concave quadrilateral. The fix was made to both the 2D Cartesian and 2D spherical weight conservative calculation.
   * Expected bit-for-bit changes:
-    * Small changes to first-order conservative weights for destination cells that are concave. These changes can occur for both 2D Cartesian and 2D spherical Grids or Meshes. 
+    * Small changes to first-order conservative weights for destination cells that are concave. These changes can occur for either 2D Cartesian or 2D spherical Grids or Meshes. 
 
 ### ESMF_8_5_0_beta_snapshot_08
 
